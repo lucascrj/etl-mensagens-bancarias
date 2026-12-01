@@ -1,0 +1,6 @@
+﻿id;nome;conta;cartao;saldo;mensagem
+1;Ana Souza;00001-1;**** 1001;250.00;Ana, que tal começar sua reserva? Pequenos valores já fazem diferença.
+2;Bruno Lima;00002-2;**** 1002;1800.50;Bruno, você já deu o primeiro passo! Conheça opções para sua reserva.
+3;Carla Dias;00003-3;**** 1003;12500.00;Carla, que tal conhecer opções para diversificar seus investimentos?
+4;Diego Alves;00004-4;**** 1004;0.00;Diego, que tal começar sua reserva? Pequenos valores já fazem diferença.
+5;Elisa Rocha;00005-5;**** 1005;5000.00;Elisa, que tal conhecer opções para diversificar seus investimentos?
